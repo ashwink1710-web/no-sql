@@ -1,0 +1,113 @@
+# Quick Admin Reference
+
+## Login to Admin Dashboard
+
+**URL:** `http://localhost:3000/admin`
+
+**Credentials:**
+- Email: `admin@example.com`
+- Password: `adminpass`
+
+---
+
+## Add a Book in 3 Steps
+
+1. **Click** "+ Add New Book" button
+2. **Fill** the form:
+   - Title (required)
+   - Authors (required, comma-separated)
+   - ISBN (optional)
+   - Genres (comma-separated)
+   - Description
+   - Number of Copies
+3. **Click** "Add Book"
+
+---
+
+## Example: Add "The Hobbit"
+
+```
+Title:       The Hobbit
+Authors:     J.R.R. Tolkien
+ISBN:        978-0547928227
+Genres:      Fantasy, Adventure
+Description: A fantasy adventure through Middle-earth
+Copies:      5
+```
+
+---
+
+## Delete a Book
+
+1. Find book in the table
+2. Click "Delete" button
+3. Click "Confirm" to remove
+
+---
+
+## View Statistics
+
+- **Total Books**: All unique books in library
+- **Total Copies**: All book instances
+- **Books Borrowed**: Currently borrowed
+- **Available Copies**: Ready to borrow
+
+---
+
+## Common Tasks
+
+### Search for Books
+Use the search bar on home page with book title, author, or genre
+
+### Borrow a Book (as User)
+1. Go to home page
+2. Click on book
+3. Click "Borrow Book" button
+
+### Return a Book (as User)
+1. Go to book details
+2. Click "Return" button
+
+---
+
+## Keyboard Shortcuts
+
+- `Ctrl+F5` - Hard refresh browser cache
+- `F12` - Open developer tools for debugging
+
+---
+
+## Need Help?
+
+- Check ADMIN_GUIDE.md for detailed documentation
+- Check README.md for project overview
+- Ensure MongoDB is running locally
+- Verify backend is running on port 4000
+- Verify frontend is running on port 3000
+
+---
+
+## Files Structure
+
+```
+backend/
+├── controllers/
+│   └── bookController.js    ← Handles book CRUD
+├── routes/
+│   └── books.js             ← Book API routes
+└── models/
+    └── Book.js              ← Book schema
+
+frontend/
+├── components/
+│   └── AddBookForm.jsx      ← Form component
+├── pages/
+│   └── AdminDashboard.jsx   ← Dashboard page
+└── services/
+    └── api.js               ← API client
+```
+
+---
+
+**Version:** 1.0.0  
+**Last Updated:** November 12, 2025
